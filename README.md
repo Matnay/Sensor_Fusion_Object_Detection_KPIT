@@ -197,12 +197,12 @@ cd multi_sensor_fusion/test && python3 -m unittest
 ## Acknowledgements
 
 - `nuscenes2bag` is adapted from [clynamen/nuscenes2bag](https://github.com/clynamen/nuscenes2bag)
-  (MIT) by [clynamen](https://github.com/clynamen) and [ChernoA](https://github.com/ChernoA).
+  (MIT) by clynamen and ChernoA.
 - JSON parsing uses [nlohmann/json](https://github.com/nlohmann/json) (MIT).
 - The detector was built with the
   [TensorFlow Object Detection API](https://github.com/tensorflow/models/tree/master/research/object_detection).
 
-## Contact
+## License
 
-Pranay Mathur: [matnay17@gmail.com](mailto:matnay17@gmail.com) ·
-[LinkedIn](https://www.linkedin.com/in/pranay-mathur1998/)
+This project is licensed under the [Apache License 2.0](LICENSE). The vendored
+`nuscenes2bag` converter and `nlohmann/json` keep their original MIT licenses.
