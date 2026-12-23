@@ -1,0 +1,13 @@
+<launch>
+  <!-- Play a bag written by nuscenes2bag, publishing /clock. -->
+  <arg name="bag" doc="absolute path to the .bag file"/>
+  <arg name="loop" default="true"/>
+  <arg name="rate" default="1.0"/>
+
+  <arg if="$(arg loop)" name="loop_flag" value="--loop"/>
+  <arg unless="$(arg loop)" name="loop_flag" value=""/>
+
+  <param name="use_sim_time" value="true"/>
+  <node pkg="rosbag" type="play" name="player" output="screen" required="true"
+        args="--clock $(arg loop_flag) --rate $(arg rate) $(arg bag)"/>
+</launch>

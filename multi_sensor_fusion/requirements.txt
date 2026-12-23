@@ -1,0 +1,6 @@
+# Python 3.8 (ROS Noetic / Ubuntu 20.04). ROS packages (rospy, cv_bridge,
+# vision_msgs, ...) come from apt/rosdep, not pip.
+tensorflow>=2.4,<2.14
+numpy
+pandas
+pillow

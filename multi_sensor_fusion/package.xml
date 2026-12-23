@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>multi_sensor_fusion</name>
+  <version>1.0.0</version>
+  <description>
+    Camera, LiDAR and radar fusion for object classification and LiDAR BEV
+    object detection on the nuScenes dataset, implemented on ROS.
+  </description>
+
+  <maintainer email="matnay17@gmail.com">Pranay Mathur</maintainer>
+  <author>Pranay Mathur</author>
+  <author>Ravish Kumar</author>
+  <author>Rahul Jain</author>
+  <license>TODO</license>
+  <url type="repository">https://github.com/Matnay/Sensor_Fusion_Object_Detection_KPIT</url>
+
+  <buildtool_depend>catkin</buildtool_depend>
+  <buildtool_depend condition="$ROS_PYTHON_VERSION == 3">python3-setuptools</buildtool_depend>
+
+  <exec_depend>cv_bridge</exec_depend>
+  <exec_depend>message_filters</exec_depend>
+  <exec_depend>nuscenes2bag</exec_depend>
+  <exec_depend>rosbag</exec_depend>
+  <exec_depend>rospkg</exec_depend>
+  <exec_depend>rospy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>vision_msgs</exec_depend>
+  <exec_depend condition="$ROS_PYTHON_VERSION == 3">python3-numpy</exec_depend>
+  <exec_depend condition="$ROS_PYTHON_VERSION == 3">python3-opencv</exec_depend>
+  <!-- TensorFlow 2 is not packaged by rosdep: pip install -r requirements.txt -->
+
+  <test_depend>rosunit</test_depend>
+</package>

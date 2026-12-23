@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.catkin_tools/
+build/
+devel/
+install/
+logs/
+*.bag
+*.record
+multi_sensor_fusion/training/data/
