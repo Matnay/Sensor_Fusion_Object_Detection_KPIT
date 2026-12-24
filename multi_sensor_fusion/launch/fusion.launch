@@ -1,0 +1,24 @@
+<launch>
+  <!-- BEV rasterisers + fusion classifier (+ optional LiDAR BEV detector).
+       Start a bag first, e.g.:  roslaunch multi_sensor_fusion play_bag.launch bag:=/abs/path/61.bag -->
+  <arg name="weights" default="$(find multi_sensor_fusion)/models/fusion/fusion.weights.h5"
+       doc="weights written by training/train_fusion.py"/>
+  <arg name="classifier" default="true"/>
+  <arg name="detector" default="true"/>
+  <arg name="score_threshold" default="0.5"/>
+
+  <param name="use_sim_time" value="true"/>
+
+  <node pkg="multi_sensor_fusion" type="lidar_bev_node.py" name="lidar_bev" output="screen"/>
+  <node pkg="multi_sensor_fusion" type="radar_bev_node.py" name="radar_bev" output="screen"/>
+
+  <node if="$(arg classifier)" pkg="multi_sensor_fusion" type="fusion_classifier_node.py"
+        name="fusion_classifier" output="screen">
+    <param name="weights" value="$(arg weights)"/>
+  </node>
+
+  <node if="$(arg detector)" pkg="multi_sensor_fusion" type="lidar_detector_node.py"
+        name="lidar_detector" output="screen">
+    <param name="score_threshold" value="$(arg score_threshold)"/>
+  </node>
+</launch>

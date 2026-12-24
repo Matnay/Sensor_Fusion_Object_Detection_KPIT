@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>nuscenes2bag</name>
+  <version>0.1.0</version>
+  <description>
+    Converts the nuScenes dataset (camera, LiDAR, radar, ego pose, TF) into ROS bags.
+    Vendored from https://github.com/clynamen/nuscenes2bag and adapted for ROS Noetic.
+  </description>
+
+  <maintainer email="matnay17@gmail.com">Pranay Mathur</maintainer>
+  <license>MIT</license>
+  <url type="repository">https://github.com/Matnay/Sensor_Fusion_Object_Detection_KPIT</url>
+  <url type="website">https://github.com/clynamen/nuscenes2bag</url>
+  <author email="clynamen@gmail.com">clynamen</author>
+  <author>ChernoA</author>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <build_depend>message_generation</build_depend>
+  <build_depend>boost</build_depend>
+  <build_depend>libpcl-all-dev</build_depend>
+  <exec_depend>message_runtime</exec_depend>
+
+  <depend>cv_bridge</depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>pcl_conversions</depend>
+  <depend>pcl_ros</depend>
+  <depend>rosbag</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>tf</depend>
+</package>

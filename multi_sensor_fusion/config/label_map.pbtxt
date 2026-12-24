@@ -1,0 +1,12 @@
+# Classes of the Faster R-CNN LiDAR BEV detector (num_classes: 2 in
+# models/faster_rcnn_inception_v2_lidar_bev/pipeline.config).
+# The original label map was not committed with the model. Check this order
+# against your training data before trusting the detector's labels.
+item {
+  id: 1
+  name: 'car'
+}
+item {
+  id: 2
+  name: 'pedestrian'
+}
