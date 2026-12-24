@@ -7,13 +7,11 @@ This is the code for the paper
 [*Multi-sensor Fusion-Based Object Detection Implemented on ROS*](https://doi.org/10.1007/978-981-16-7996-4_40)
 (Machine Learning and Autonomous Systems, Springer, 2022).
 
-![Fusion output on a nuScenes scene](docs/media/fusion_demo.gif)
-
 | Faster R-CNN detections on the LiDAR bird's-eye view | Front camera with LiDAR view |
 | --- | --- |
 | ![LiDAR BEV detection](docs/media/lidar_bev_detection.png) | ![Camera and LiDAR](docs/media/camera_lidar_view.png) |
 
-A longer recording is in [docs/media/fusion_demo.mp4](docs/media/fusion_demo.mp4).
+A demo recording is in [docs/media/fusion_demo.mp4](docs/media/fusion_demo.mp4).
 
 ## How it works
 
