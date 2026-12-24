@@ -198,7 +198,6 @@ cd multi_sensor_fusion/test && python3 -m unittest
 
 - `nuscenes2bag` is adapted from [clynamen/nuscenes2bag](https://github.com/clynamen/nuscenes2bag)
   (MIT) by clynamen and ChernoA.
-- JSON parsing uses [nlohmann/json](https://github.com/nlohmann/json) (MIT).
 - The detector was built with the
   [TensorFlow Object Detection API](https://github.com/tensorflow/models/tree/master/research/object_detection).
 
